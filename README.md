@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-%3E%3D3.10-blue" alt="Python">
   <img src="https://img.shields.io/badge/PyTorch-%3E%3D2.0-red" alt="PyTorch">
-  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+  <img src="https://img.shields.io/badge/License-AGPL--3.0--only-blue" alt="License">
   <img src="https://img.shields.io/badge/DOI-10.1088%2F2634--4386%2Fac4fb7-blue" alt="DOI">
 </p>
 
@@ -489,4 +489,4 @@ Co-author of the bit-slicing publication. This repository contains my implementa
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) file.
+The project software is licensed under the [GNU AGPL v3 only](LICENSE) (AGPL-3.0-only). See [scope and notices](RIGHTS.md).
